@@ -1,0 +1,8 @@
+<!-- Dyski top bar, shared by dyski.co and soundmaps.dyski.co. Edit in the build sources; site.dyski_url is set in each site's _config.yml -->
+<div class="dyskiband"><div class="wrap dyskibar">
+  <a class="brand" href="{{ site.dyski_url }}/">Dyski</a>
+  <nav id="dyskinav" aria-label="Dyski"><a href="{{ site.dyski_url }}/" data-k="res">Residencies</a><a href="https://soundmaps.dyski.co/"{% if include.sm %} aria-current="page"{% endif %}>Sound Maps</a><a href="{{ site.dyski_url }}/About" data-k="about">About</a><a href="{{ site.dyski_url }}/contact-form" data-contact data-k="contact">Contact</a></nav>
+  <a class="subbtn" href="{{ site.dyski_url }}/Subscribe" data-k="sub">Subscribe</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="dyskinav">Menu</button>
+</div></div>
+<script>window.DYSKI_URL="{{ site.dyski_url }}"</script>
