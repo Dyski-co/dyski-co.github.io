@@ -1,0 +1,25 @@
+---
+permalink: /404.html
+---
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Page not found · Dyski</title>
+<link rel="stylesheet" href="/css/style.css?v=39"><link rel="stylesheet" href="/dyski.css?v=17">
+{% include dyski-assets.html %}
+<script>
+(function(){
+  var pages = ["About", "Archive", "Biophilic-Sound", "Catrina-Davies-Impossible-Stories", "Field-Work", "Index", "LinkInBio", "Paul-Cousins-Composing-With-Tape", "Port-Navas-Sessions", "Sound-Maps-Residency", "Sounding-Ground-Laura-Misch", "Subscribe", "The-Mixing-Residency", "Tom-Whitwell-Radio-Music", "Tom-Whitwell-Sound-Maps", "Tom-Whitwell-Sound-Maps", "Visual-Music", "Weekend-Modular", "Works-in-Progress", "access", "composing-with-tape", "contact-form", "funded-places", "index", "music-retreats", "sound-maps", "support", "terms"];
+  var path = location.pathname.replace(/^\/+|\/+$/g, '').replace(/\.html$/i, '');
+  var low = path.toLowerCase();
+  for (var i = 0; i < pages.length; i++) {
+    if (pages[i].toLowerCase() === low && pages[i] !== path) { location.replace('/' + pages[i] + location.search + location.hash); return; }
+  }
+})();
+</script>
+</head><body>
+{% include dyski-head.html %}
+<main class="wrap page"><div class="row titlerow" style="--cols:minmax(0,1fr)"><div class="col"><h1>Page not found</h1>
+<p class="sub">This page has moved or no longer exists.</p></div></div>
+<p><a href="/">See every residency</a> or <a href="/Archive">the archive</a>.</p></main>
+{% include dyski-foot.html %}
+</body></html>

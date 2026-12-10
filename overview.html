@@ -1,0 +1,278 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Dyski · Overview</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Dyski: immersive, place-based workshops and residencies for musicians and sound artists.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dyski"><meta property="og:title" content="Dyski · Overview"><meta property="og:url" content="https://dyski.co/overview"><meta property="og:image" content="https://dyski.co/images/12631e10-751A1041-2.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="canonical" href="https://dyski.co/overview">
+<style>
+@font-face{font-family:"U001";src:url(/fonts/u001-reg.woff2) format("woff2");font-weight:100 499;font-style:normal;font-display:swap}
+@font-face{font-family:"U001";src:url(/fonts/u001-ita.woff2) format("woff2");font-weight:100 499;font-style:italic;font-display:swap}
+@font-face{font-family:"U001";src:url(/fonts/u001-bol.woff2) format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+:root{--ink:#fff;--mute:#9a9a9a;--rule:#2b2b2b;--hi:#ff6a1a}
+*{box-sizing:border-box}
+html{background:#000;-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;color:var(--ink);font-family:"U001","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover;background:#111}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote{margin:0}
+
+/* Deck: every slide is a fixed 16:10 page that scales as one piece, up to 1440 wide */
+.deck{width:min(100vw,1440px);margin:0 auto}
+.slide{container-type:inline-size;width:100%}
+.page{position:relative;aspect-ratio:16/10;display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule);font-size:1.22cqw;line-height:1.36;overflow:hidden}
+.page.full{grid-template-columns:1fr}
+.strap{position:absolute;z-index:2;left:0;right:0;top:0;display:grid;grid-template-columns:1fr 1fr;padding:1.7cqw 4.4cqw 0;font-size:.92cqw;font-weight:700;pointer-events:none}
+.strap a,.strap span{pointer-events:auto}
+.strap .l{display:flex;align-items:center;gap:.9cqw}
+.strap svg{width:1.5cqw;height:1.5cqw}
+.strap .r{display:flex;justify-content:space-between;padding-left:1.4cqw;text-shadow:0 0 1cqw rgba(0,0,0,.7)}
+.txt{padding:6.4cqw 4.4cqw 3.4cqw;display:flex;flex-direction:column}
+.txt p{max-width:34em;margin-bottom:.8em}
+.q{color:var(--hi);font-size:1.5cqw;font-weight:700;margin-bottom:1.1em}
+.big{font-size:1.95cqw;line-height:1.24}
+.huge{font-size:3.5cqw;line-height:1.06;font-weight:700;letter-spacing:-.015em}
+.small{font-size:.95cqw;color:var(--mute)}
+.pic{position:relative}
+.pic img{position:absolute;inset:0}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:.5cqw;padding:5.2cqw 4.4cqw 3.4cqw 0}
+.mosaic div{position:relative}.mosaic img{position:absolute;inset:0}
+.mosaic .wide{grid-column:1/3}
+blockquote p{font-size:1.38cqw;line-height:1.32}
+cite{display:block;font-style:normal;color:var(--mute);font-size:.95cqw;margin-top:.5em}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:2.6cqw 2cqw;margin-top:auto}
+.nums b{display:block;font-size:6.2cqw;line-height:.95;font-weight:700;letter-spacing:-.025em}
+.nums span{display:block;margin-top:.5cqw;color:var(--mute);font-size:1.05cqw}
+.places{margin-top:2.6cqw;padding-top:1.2cqw;border-top:1px solid var(--rule);font-size:1.05cqw;color:var(--mute)}
+.places b{color:var(--ink);font-weight:400}
+.wrap{padding:6.4cqw 4.4cqw 3.4cqw;display:flex;flex-direction:column}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4.4cqw}
+.row{display:grid;gap:.9cqw;margin-top:auto}
+.row.c3{grid-template-columns:repeat(3,1fr)}.row.c4{grid-template-columns:repeat(4,1fr)}.row.c5{grid-template-columns:repeat(5,1fr)}
+.row .ph{position:relative;aspect-ratio:4/3}.row.c4 .ph{aspect-ratio:5/7}.row.c5 .ph{aspect-ratio:4/5}.row.c5{margin-top:3.4cqw}
+.row .ph img,.row .ph video{position:absolute;inset:0}
+video{display:block;width:100%;height:100%;object-fit:cover;background:#111}
+.row h3{font-size:1.3cqw;margin:1cqw 0 .3cqw;font-weight:700}
+.row p{font-size:1cqw;line-height:1.34;color:#d9d9d9}
+.type{position:absolute;inset:0;border:1px solid var(--rule);display:flex;align-items:flex-end;padding:1.1cqw;font-size:2.6cqw;line-height:1;font-weight:700;letter-spacing:-.01em}
+.asks{display:grid;grid-template-columns:1fr 1fr;gap:2.2cqw 2cqw;margin-top:auto;border-top:1px solid var(--rule);padding-top:1.8cqw}
+.asks h3{color:var(--hi);font-size:1.3cqw;margin-bottom:.6em}
+.asks .fig{font-size:3.3cqw;line-height:1;font-weight:700;letter-spacing:-.02em;margin-bottom:.25em}
+.asks p{font-size:1.08cqw;margin-bottom:0;line-height:1.34}
+.trio{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.25fr 1fr;gap:.5cqw;padding:5.2cqw 4.4cqw 3.4cqw 0}
+.trio figure{position:relative}.trio img{position:absolute;inset:0}
+.trio figcaption{position:absolute;left:.7cqw;bottom:.6cqw;right:.7cqw;font-size:.82cqw;font-weight:700;text-shadow:0 0 .8cqw #000,0 0 .3cqw #000}
+.trio .wide{grid-column:1/3}
+.reel{display:flex;align-items:center;justify-content:flex-end;gap:.8cqw;padding:5.2cqw 4.4cqw 3.4cqw 0}.reel iframe{border:0;background:#fff;height:48cqw;width:21.6cqw;flex:none}
+.pulse{position:absolute;inset:0;pointer-events:none}.pulse i{position:absolute;width:13%;aspect-ratio:1;border:1px solid #555;border-radius:50%;transform:translate(-50%,-50%) scale(.28);opacity:.6;animation:pulse 2.4s linear infinite}
+@keyframes pulse{to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+@media(prefers-reduced-motion:reduce){.pulse i{animation:none;opacity:0}}
+.asks .fig.sm{font-size:2.2cqw}
+.last{justify-content:center}
+.credit{position:absolute;left:4.4cqw;right:4.4cqw;bottom:2.2cqw;font-size:.78cqw;color:#6f6f6f}
+.last .huge a{text-decoration-color:var(--hi)}
+
+/* Phone: the same slides, stacked */
+@media(max-width:760px){
+.page{aspect-ratio:auto;display:block;font-size:16px;overflow:visible}
+.strap{position:static;display:flex;justify-content:space-between;padding:16px 20px 0;font-size:13px}
+.strap .r{padding:0;text-shadow:none}.strap .r span{display:none}
+.strap svg{width:20px;height:20px}.strap .l{gap:10px}
+.txt,.wrap{padding:26px 20px 30px}
+.q{font-size:20px}.big{font-size:22px}.huge{font-size:34px}.small,cite{font-size:14px}
+blockquote p{font-size:18px}
+.pic{aspect-ratio:4/3}
+.mosaic,.trio{padding:0;gap:6px;grid-template-rows:none}
+.reel{display:block;padding:0 20px 30px}.reel iframe{display:block;height:auto;width:100%;max-width:400px;aspect-ratio:9/17.6;margin:0 0 16px}
+.mosaic div,.trio figure{aspect-ratio:4/3}
+.trio figcaption{font-size:12px;left:10px;bottom:8px}
+.nums{margin-top:28px;gap:26px 16px}.nums b{font-size:58px}.nums span,.places{font-size:14px}.places{margin-top:26px;padding-top:14px}
+.two{grid-template-columns:1fr;gap:22px}
+.row{margin-top:26px;gap:26px 10px}
+.row.c3{grid-template-columns:1fr}.row.c4,.row.c5{grid-template-columns:1fr 1fr}
+.row h3{font-size:17px;margin:10px 0 3px}.row p{font-size:14.5px}
+.type{font-size:30px;padding:12px}
+.credit{position:static;font-size:12px;margin-top:40px}
+.asks{grid-template-columns:1fr;gap:26px;margin-top:26px;padding-top:22px}
+.asks h3{font-size:18px}.asks .fig{font-size:44px}.asks .fig.sm{font-size:30px}.asks p{font-size:16px}
+}
+</style>
+</head>
+<body>
+<main class="deck">
+
+<section class="slide"><div class="page">
+<div class="strap"><a class="l" href="/" style="text-decoration:none"><svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#fff" d="M62 61H255A194 194 0 0 1 255 449H62Z"/></svg>Dyski</a><div class="r"><span>Immersive, place-based workshops and residencies</span><a href="/">dyski.co</a></div></div>
+<div class="txt" style="justify-content:center">
+<h1 class="q">What is Dyski?</h1>
+<p class="big">Dyski, pronounced [ˈdɪski], a Cornish verb meaning <i>to learn</i>, or <i>to teach</i>, is a school for creative practice.</p>
+<p>Dyski runs immersive, place-based workshops and residencies for musicians and sound artists. These take place in small groups, over a week, with an emphasis on immersion, iteration, and working closely with the conditions of a place.</p>
+<p>Each residency is held as a whole environment. Food, shared meals, rest, conversation, and the rhythm of living together are treated as part of the experience, not as extras around it.</p>
+</div>
+<div class="pic"><img alt="A group walking through bluebell woods with recording kit" src="images/a78e8386-Sound-Maps-2025-23-4.jpg" width="900" height="1600" style="object-position:50% 78%"></div>
+</div></section>
+
+<section class="slide"><div class="page">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span>Cornwall and Toronto so far</span><a href="/">dyski.co</a></div></div>
+<div class="txt" style="justify-content:center">
+<h2 class="q" style="margin-bottom:2.2em">So far</h2>
+<div class="nums" style="margin-top:0">
+<div><b>20+</b><span>residencies since 2024</span></div>
+<div><b>200+</b><span>alumni</span></div>
+<div><b>70</b><span>funded places</span></div>
+<div><b>8–10</b><span>residencies a year</span></div>
+</div>
+<p class="places"><b>Cornwall and Toronto so far.</b> Asia and Japan in planning.</p>
+</div>
+<div class="pic"><img loading="lazy" alt="Five people spread around a living room, each working on synths and laptops" src="images/12631e10-751A1041-2.jpg" width="1600" height="1067"></div>
+</div></section>
+
+<section class="slide"><div class="page">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="txt" style="justify-content:center">
+<h2 class="q">Who is it for?</h2>
+<p class="big">For musicians, composers, sound artists and anyone working at the edges of their practice.</p>
+<p>Each residency brings together a mix of people, perspectives, and creative approaches. Rather than working toward a single outcome, the focus is on creating conditions where people can experiment, move quickly, try things out, and better understand their own creative practice.</p>
+<p>We provide funded places on every programme so that cost is never the deciding factor.</p>
+</div>
+<div class="mosaic">
+<div class="wide"><img loading="lazy" alt="Three people laughing around a table of mixers, synths and laptops" src="images/hannah-three-at-table.jpg" style="object-position:50% 40%"></div>
+<div><img loading="lazy" alt="Two people sitting on the floor with portable synth cases and a laptop" src="images/hannah-floor-pair.jpg" style="object-position:50% 60%"></div>
+<div><img loading="lazy" alt="Three people around a table of reel to reel tape machines, one laughing into a microphone" src="images/tape-round-table.jpg" style="object-position:100% 40%"></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="page">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="txt" style="justify-content:center">
+<h2 class="q">Why is it important?</h2>
+<p class="big">Dyski Access CIC is built on the belief that financial circumstance shouldn't determine who gets to develop their practice.</p>
+<p>Independent creative practice matters. The people we work with have something worth developing and they just need the conditions to do it. We exist to create those conditions, and to make sure access to them isn't determined by circumstance.</p>
+<blockquote style="margin-top:1.2em">
+<p>“I was blown away by the fully funded place and the ease of the application process. I'd been nervous about taking part, but everything was made so easy and welcoming. I gained new skills, met inspiring people, produced four sound art pieces (starting from scratch!), and was whisked away from everyday life.”</p>
+<cite>Luanna, funded place</cite>
+</blockquote>
+</div>
+<div class="pic"><img loading="lazy" alt="Someone listening on headphones on a window seat with a portable synth" src="images/30266543-Sound-Maps-2025-127.jpg" width="1600" height="1141" style="object-position:38% 50%"></div>
+</div></section>
+
+<section class="slide"><div class="page full">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="wrap" style="height:100%">
+<h2 class="q">What happens afterwards</h2>
+<div class="two">
+<div>
+<p class="big" style="margin-bottom:.6em">Dyski programmes are designed not just to support practitioners during their time with us, but to help them build durable professional networks and sustain their work long after a programme ends.</p>
+<p>The first Sound Maps, led by Tom Whitwell in 2024, was the inspiration and the spark for the Music Thing Modular Workshop System. Tom made the portable modular synthesiser for that week, and it went on to become a product launch of its own. Three Sound Maps residencies have each released an album.</p>
+</div>
+<blockquote>
+<p>“I'm still in touch with many of the original group and that's opened up more opportunities outside of Dyski for collaboration on various other music projects.”</p>
+<cite>Sound Maps participant</cite>
+</blockquote>
+</div>
+<div class="row c3">
+<div class="ph"><img loading="lazy" alt="Patching a small modular synth on headphones" src="images/36a6b1be-Sound-Maps-2025-81-1.jpg"></div>
+<div class="ph"><img loading="lazy" alt="Reaching for a four track recorder on a table of small instruments" src="images/hannah-mixer.jpg"></div>
+<div class="ph"><img loading="lazy" alt="Two people working something out at a laptop and synths" src="images/hannah-laptop-pair.jpg"></div>
+</div>
+</div>
+</div></section>
+
+<section class="slide"><div class="page full">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="wrap" style="height:100%">
+<h2 class="q">The residencies</h2>
+<p class="big" style="max-width:30em">A small group lives and works together for five nights, led by an artist at the top of their field.</p>
+<div class="row c4">
+<figure><div class="ph"><img loading="lazy" alt="Hands holding a Sound Maps graphic score, a map of the place beside a key of symbols" src="images/e1aafaf1-751A9913.jpg" style="object-position:40% 55%"></div><h3>Sound Maps</h3><p>An Album in One Week: Graphic Scores in Cornwall's Quiet</p></figure>
+<figure><div class="ph"><img loading="lazy" alt="Two people in headphones tuning handheld radios at a bay window, with the lighthouse faint in the mist outside" src="images/radio-music-window.jpg?v=2" style="object-position:30% 58%"></div><h3>Radio Music</h3><p>Field Recording from the Ether</p></figure>
+<figure><div class="ph"><video autoplay muted loop playsinline preload="metadata" poster="images/tape-loop-poster.jpg?v=2" aria-label="A hand working two reel to reel tape machines, seen from above, reels turning"><source src="media/tape-loop.mp4?v=2" type="video/mp4"></video></div><h3>Composing with Tape</h3><p>A Week of Experimental Analog Music Creation</p></figure>
+<figure><div class="ph"><img loading="lazy" alt="Laura Misch holding a microphone up to the mouth of a cave, with a wooded valley beyond" src="images/laura-misch-quarry.jpg" style="object-position:50% 62%"></div><h3>Sounding Ground, with Laura Misch</h3><p>Improvising with the Elements</p></figure>
+</div>
+</div>
+</div></section>
+
+<section class="slide"><div class="page">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="txt" style="justify-content:center">
+<h2 class="q">On film</h2>
+<p class="big" style="margin-bottom:.35em">Composing with Tape</p>
+<p>A week of experimental analog music creation in Cornwall, led by Paul Cousins.</p>
+<p class="small" style="margin-bottom:2.4em">Video by @paulcousinsmusic. <a href="https://www.instagram.com/reel/DeHMDZUOAVm/" target="_blank" rel="noopener">Watch on Instagram</a></p>
+<p class="big" style="margin-bottom:.35em">Radio Music</p>
+<p>Field recording from the ether. A week at Housel Bay on the Lizard Peninsula, a place deeply connected to the earliest days of broadcast history.</p>
+<p class="small"><a href="https://www.instagram.com/dyski.co/reel/DQ6yKVeCG7x/" target="_blank" rel="noopener">Watch on Instagram</a></p>
+</div>
+<div class="reel">
+<iframe title="Composing with Tape, the week in one reel" loading="lazy" src="https://www.instagram.com/reel/DeHMDZUOAVm/embed/" allowfullscreen scrolling="no"></iframe>
+<iframe title="Radio Music, a week in one reel" loading="lazy" src="https://www.instagram.com/reel/DQ6yKVeCG7x/embed/" allowfullscreen scrolling="no"></iframe>
+</div>
+</div></section>
+
+<section class="slide"><div class="page full">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="wrap" style="height:100%">
+<h2 class="q">What's coming up in 2027 and beyond</h2>
+<div class="row c5">
+<figure><div class="ph"><img loading="lazy" alt="Talking over synths at a table in the garden" src="images/800/c6609b67-Sound-Maps-2025-50.jpg"></div><h3>Rural Synth Club</h3><p>Free afternoon and evening sessions in Cornwall, making space for people whose lives and work are not in the big urban centres. Ten stations around a table, with instruments to share for anyone who arrives without their own. A test event in January, then a spring roll out, with further clubs run by Dyski alumni elsewhere.</p></figure>
+<figure><div class="ph"><img loading="lazy" alt="The Sound Maps Duets world map, with dots where people have signed up and lines joining pairs" src="images/sound-maps-duets-map.jpg"><span class="pulse" aria-hidden="true"><i style="left:45.7%;top:25.2%"></i><i style="left:66.6%;top:27.1%"></i><i style="left:61.2%;top:33.1%"></i><i style="left:61.8%;top:37.6%"></i><i style="left:42.6%;top:32.7%"></i><i style="left:51.2%;top:39.5%"></i><i style="left:72.6%;top:55.3%"></i><i style="left:84.9%;top:59.8%"></i><i style="left:95.3%;top:51.3%"></i><i style="left:86.5%;top:91.5%"></i><i style="left:24.0%;top:18.5%"></i></span></div><h3>Sound Maps | Duets</h3><p>Two people, two places, one graphic score. It pairs two people, musicians or sound artists, wherever they are in the world. Each pair gets a unique graphic score made from the maps of both their places, and makes a piece together for a shared album. Now open at soundmaps.dyski.co.</p></figure>
+<figure><div class="ph"><img loading="lazy" alt="A path through bluebell woods" src="images/e79a18da-Greenwood-DSC_5172-Edit.jpg"></div><h3>Forest Camp</h3><p>A week long summer residency held outdoors, in woodland, focusing on forest sounds and spatial sound. We are visiting venues in January. Funding bid in progress, with a Forestry England partnership to be confirmed.</p></figure>
+<figure><div class="ph"><img loading="lazy" alt="Recording the frozen shore of Lake Ontario with a long microphone" src="images/800/59743740-IMG_2488.jpg" style="object-position:75% 50%"></div><h3>Sound Maps, Asia</h3><p>Sound Maps has run twice in Cornwall and once on Toronto Island, made with three universities in Ontario. We are planning to take Sound Maps to Asia, and are speaking to multiple partners about that currently.</p></figure>
+<figure><div class="ph"><video autoplay muted loop playsinline preload="metadata" poster="images/uk-japan-poster.jpg" aria-label="Short clips from Japan: a rainy street, a rice field below mountains, a crow in a pine tree"><source src="media/uk-japan.mp4" type="video/mp4"></video></div><h3>UK and Japan</h3><p>Following a research trip to visit Kyoto Art Center, Studio Kura and the artist and musician Daisuke Tanabe, we are in the process of planning a one week intensive residency for five artists from the UK and Europe and five from Japan, who then spend a month working together in Japan. Awaiting funding, and seeking UK universities as collaborators.</p></figure>
+</div>
+</div>
+</div></section>
+
+<section class="slide"><div class="page">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="txt">
+<h2 class="q">Ways to help</h2>
+<p class="big">Every workshop runs on portable gear: speakers, small mixers, cables, field recorders and synths.</p>
+<p>When people want to make something together, three or four of them quickly set up a jam somewhere, and a small speaker, a compact mixer or a recorder is what makes that possible.</p>
+<div class="asks">
+<div><h3>Equipment</h3><p class="fig">Donated</p><p>New, B stock or ex demo. It goes straight into people's hands at workshops, residencies and the Rural Synth Club.</p></div>
+<div><h3>Sponsor a place</h3><p class="fig">£1,250</p><p>Covers the full cost of one place: the residency, accommodation and all meals.</p></div>
+<div><p class="fig sm">Discounted</p><p>Where a donation isn't possible, an education price for Dyski Access CIC, our community interest company.</p></div>
+<div><p class="fig sm">10 places</p><p>Our aim for 2027 is ten places sponsored by organisations. Demand is far greater than the places we can fund.</p></div>
+</div>
+</div>
+<div class="pic"><img loading="lazy" alt="Two people working together on a sofa with a synth, a laptop and a small speaker" src="images/255acf18-751A1163.jpg" width="1600" height="1067" style="object-position:40% 50%"></div>
+</div></section>
+
+<section class="slide"><div class="page">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="txt" style="justify-content:center">
+<h2 class="q">Dion Star</h2>
+<p class="big">Dyski was founded in 2024 by Dion Star, a multidisciplinary artist, writer, and musician whose practice spans visual art, performance, and sound.</p>
+<p>He created the poster artwork and titles for the feature films <i>Bait</i> and <i>Enys Men</i>, co-authored <i>Creativity Begins With You</i>, and taught at Falmouth University for 12 years.</p>
+<p>As a musician, he crafts ambient soundscapes and collaborates with filmmaker Mark Jenkin as part of The Cornish Sound Unit, touring the live score to <i>Rose of Nevada</i> with BFI Distribution, including at the BFI IMAX. He toured with Ben Howard, celebrating the 10th anniversary of <i>I Forget Where We Were</i>, and plays in the A Blaze of Feather and Teddy Hunter bands.</p>
+<p>Dion works closely with each residency lead and is actively involved in shaping how the residencies are run and experienced.</p>
+</div>
+<div class="trio">
+<figure class="wide"><img loading="lazy" alt="Dion Star on stage with the Ben Howard band" src="images/dion-ben-howard-band.jpg" style="object-position:50% 72%"><figcaption>Ben Howard band</figcaption></figure>
+<figure><img loading="lazy" alt="Dion Star and Mark Jenkin performing the Rose of Nevada live score among synths and tape machines, in orange light" src="images/800/dion-rose-of-nevada-live-score.jpg?v=2" style="object-position:55% 40%"><figcaption>Rose of Nevada live score with Mark Jenkin, BFI IMAX</figcaption></figure>
+<figure><img loading="lazy" alt="The Teddy Hunter band playing inside the dome at CULTVR Lab, Cardiff" src="images/800/dion-teddy-hunter-cultvr.jpg"><figcaption>Teddy Hunter band, CULTVR Lab</figcaption></figure>
+</div>
+</div></section>
+
+<section class="slide"><div class="page full" style="border-bottom:0">
+<div class="strap"><span class="l">Dyski</span><div class="r"><span></span><a href="/">dyski.co</a></div></div>
+<div class="wrap last" style="height:100%">
+<h2 class="q">Contact</h2>
+<p class="huge"><a href="mailto:dion@dyski.co">dion@dyski.co</a></p>
+<p class="small" style="margin-top:2.2em;max-width:52em">Dyski Access CIC is a community interest company limited by guarantee, registered in England and Wales, company number 17090445.</p>
+<p class="credit">Residency photos by Hannah de Oliveira Whitlock and Paul Cousins. Laura Misch photo by Joya Berrow. Live photos by Jay Davison and 4Pi Productions.</p>
+</div>
+</div></section>
+
+</main>
+</body>
+</html>

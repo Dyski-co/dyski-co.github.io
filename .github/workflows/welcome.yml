@@ -1,0 +1,37 @@
+name: Welcome email
+# Once a month, on the 12th: schedules the Dyski welcome email for 9am on the 14th, to everyone who joined the Kit
+# mailing list since the last one. It waits in Kit's Broadcasts for two days so it can be checked first.
+# The newsletter goes out on the 1st, so new people never get two emails in the same week.
+# Switched on by the KIT_API_KEY repository secret; until then it runs the tests and sends nothing.
+# Run it by hand from the Actions tab: "dry" counts who would get it, "draft" makes a preview draft in Kit.
+on:
+  schedule:
+    - cron: "17 9 12 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry: count who would get it. draft: make a preview draft in Kit. send: schedule it for real"
+        type: choice
+        options: [dry, draft, send]
+        default: dry
+concurrency:
+  group: welcome
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  welcome:
+    if: github.repository == 'Dyski-co/dyski-co-source'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Tests
+        run: python3 -m unittest discover .github/welcome
+      - name: Send
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode != 'send' && inputs.mode || '' }}
+        run: python3 .github/welcome/welcome.py

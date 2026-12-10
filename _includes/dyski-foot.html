@@ -1,0 +1,32 @@
+<!-- Dyski footer, shared by dyski.co and soundmaps.dyski.co -->
+<footer class="dfootband">
+<div class="wrap dfoot">
+  <div class="fcols">
+    <div>
+      <p class="fbrand">Dyski</p>
+      <p>Pronounced [ˈdɪski], a Cornish verb meaning <span class="nw"><i>to learn</i>, or <i>to teach</i>.</span></p>
+      <p>Experimental residencies and workshops.</p>
+      <p><a href="mailto:hello@dyski.co">hello@dyski.co</a></p>
+    </div>
+    <ul class="flist">
+      <li><a href="{{ site.dyski_url }}/">Residencies</a></li>
+      <li><a href="{{ site.dyski_url }}/Archive">Archive</a></li>
+      <li><a href="{{ site.dyski_url }}{{ site.funded_path | default: "/funded-places" }}">Funded places</a></li>
+      <li><a href="{{ site.dyski_url }}/support">Support Dyski</a></li>
+      <li><a href="{{ site.dyski_url }}/About">About</a></li>
+      <li><a href="{{ site.dyski_url }}/contact-form" data-contact>Contact</a></li>
+    </ul>
+    <form class="fsub inert" id="subscribe" data-kind="subscribe" method="post">
+      <label class="fbrand" for="fsub-email">Join the mailing list</label>
+      <p>New residencies, open calls and funded places, a few times a year.</p>
+      <div class="fsubrow"><input type="email" id="fsub-email" name="EMAIL" required autocomplete="email" placeholder="Your email"><button type="submit">Subscribe</button></div>
+      <div class="hp" aria-hidden="true"><input type="text" name="dyski_hp" tabindex="-1" value="" autocomplete="off"></div>
+      <p class="done" hidden>Test only, nothing was sent.</p>
+      <p><a href="https://www.instagram.com/dyski.co/" target="_blank" rel="noopener">Instagram<span class="ext" aria-hidden="true"></span></a> · <a href="{{ site.dyski_url }}/terms">Terms</a></p>
+    </form>
+  </div>
+  <p class="cic">Dyski Access CIC is a community interest company limited by guarantee, registered in England and Wales, company number 17090445.</p>
+  {% assign note = include.note | default: site.footer_note %}{% if note %}<p class="cic">{{ note }}</p>{% endif %}
+</div>
+</footer>
+<script src="/dyski.js?v=23"></script>

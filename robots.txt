@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dyski.co/sitemap.xml

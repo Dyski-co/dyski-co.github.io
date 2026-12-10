@@ -1,0 +1,4 @@
+# dyski_url: where the main Dyski site lives, used by the shared top bar and footer.
+# Empty here, because these pages are the main site.
+dyski_url: ""
+exclude: [README.md, tests]

@@ -1,0 +1,367 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Sound Maps, Cornwall · Graphic scores residency with Tom Whitwell</title><meta name="dyski-page" content="Sound Maps, Cornwall, with Tom Whitwell"><meta property="og:type" content="website"><meta property="og:site_name" content="Dyski"><meta property="og:title" content="Sound Maps, Cornwall · Graphic scores residency with Tom Whitwell"><meta property="og:url" content="https://dyski.co/Sound-Maps-Residency"><meta property="og:image" content="https://dyski.co/images/sound-maps-cornwall-2027-c.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:description" content="An album in one week: graphic scores, improvisation and modular synths with Tom Whitwell of Music Thing Modular. Port Navas, April 17–22, 2027. Funded places.">
+<meta name="description" content="An album in one week: graphic scores, improvisation and modular synths with Tom Whitwell of Music Thing Modular. Port Navas, April 17–22, 2027. Funded places.">
+<link rel="stylesheet" href="/css/style.css?v=39">
+<style>
+/* Test only: residency template, three columns, in the Sound Maps type rules */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+.titlerow{padding-top:37px;padding-bottom:26px}
+.titlerow h1{margin:0}
+.nw{white-space:nowrap}
+.titlerow .sub{font-size:25px;line-height:1.45;font-weight:400;margin:0}
+.dates{font-size:14px;color:var(--mute);margin:6px 0 0}
+.lab{font-size:14px;color:var(--mute);margin:0 0 4px}
+.body{padding-bottom:34px}
+.body img.sq{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.body img.fig{width:100%;display:block;margin:0 0 16px}
+.body h3{margin:26px 0 8px}
+.body p{margin:0 0 14px}
+.body ul.plain{margin:0 0 6px}
+.body .small{font-size:14px}
+.note14{font-size:14px;color:var(--mute);margin:12px 0 0}
+.status{border:1px solid var(--rule);padding:14px 16px;margin:20px 0 0}
+.status h3{margin:0 0 6px}
+.status p:last-child{margin-bottom:0}
+.links a{white-space:nowrap}
+.sec{padding-top:34px;padding-bottom:34px;position:relative}
+.sec::before{content:"";position:absolute;top:0;left:max(4vw,16px);right:max(4vw,16px);border-top:1px solid var(--rule)}
+.sec>h2{margin:0 0 16px}
+.sec .cols h3{margin:0 0 8px}
+.three img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.three img.land{aspect-ratio:3/2}
+.box{border:1px solid var(--rule);padding:16px}
+.box h3{margin:0 0 12px}
+.box fieldset{border:0;padding:0;margin:0 0 12px}
+.box legend{font-size:14px;color:var(--mute);margin-bottom:4px;padding:0}
+.box label.check{margin:4px 0}
+.box .done{margin:0}
+.prices{list-style:none;padding:0;margin:8px 0 12px;border-top:1px solid var(--rule)}
+.prices li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:28px 40px;margin-top:14px}
+.logos img{height:40px;width:auto;display:block}
+/* slideshow */
+.show{position:relative;overflow:hidden;background:#f3f2ef}
+.show .track{display:flex;transition:transform .5s ease;height:100%}
+.show .track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block}
+.show.tall{aspect-ratio:3/4}.show.wide{aspect-ratio:16/9}
+.show button{position:absolute;top:0;bottom:0;width:50%;min-height:0;border:0;background:transparent;padding:0;opacity:0}
+.show .p{left:0;cursor:w-resize}.show .n{right:0;cursor:e-resize}
+.count{font-size:14px;color:var(--mute);margin:6px 0 16px}
+/* footer: Dyski links on every page */
+.foot .flinks{display:flex;flex-wrap:wrap;margin:0 0 6px;max-width:none}
+.foot .flinks a{text-decoration:none;white-space:nowrap}
+.foot .flinks a:hover{text-decoration:underline}
+.foot .flinks a+a::before{content:"|";color:var(--rule);margin:0 10px;display:inline-block}
+.testnote{background:#f3f2ef;font-size:14px;color:var(--mute);padding:8px max(4vw,16px)}
+@media(max-width:900px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols>.c3{grid-column:1/-1}}
+@media(max-width:640px){.cols{grid-template-columns:1fr;gap:24px}.cols>.c3{grid-column:auto}}
+
+/* option 2: quiet Dyski line above a project's own header */
+.dyskibar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px;font-size:14px;color:var(--mute);border-bottom:1px solid var(--rule)}
+.dyskibar a{color:inherit;text-decoration:none}
+.dyskibar a:hover{color:var(--ink);text-decoration:underline}
+.dyskibar .brand{font-weight:600}
+.dyskibar nav{font-size:14px}
+
+/* Dyski line as a grey band across the top */
+.dyskiband{background:var(--ink);color:#fff}
+.dyskiband .dyskibar{border-bottom:0;color:rgba(255,255,255,.72)}
+.dyskiband .dyskibar .brand{color:#fff}
+.dyskiband .dyskibar a:hover{color:#fff}
+.dyskiband nav .g>*+*::before,.dyskiband nav .g+.g::before{color:rgba(255,255,255,.3)}
+.dyskibar nav a[aria-current=page]{color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+.ph{aspect-ratio:1;background:#f3f2ef;display:flex;align-items:flex-end;padding:16px;font-size:14px;color:var(--mute)}
+#previous .show{margin-bottom:0}
+#previous h3{margin-top:14px}
+
+/* Basics and Highlights: hatched panels like the Sound Maps quote boxes, items on white */
+.panel{--c:rgba(36,51,214,.17);border:1px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 7px);padding:14px 14px 8px;margin:24px 0 0}
+.panel.o{--c:rgba(232,101,10,.22);--ang:-45deg;background:repeating-linear-gradient(-45deg,var(--c) 0 1px,transparent 1px 7px)}
+.body .panel h3{margin:0 0 10px}
+.panel ul.plain{border-top:0;margin:0 0 6px}
+.panel ul.plain li{background:#fff;border:1px solid var(--c);padding:8px 10px;margin:0 0 6px}
+.panel .note14{background:#fff;border:1px solid var(--c);padding:8px 10px;margin:0 0 6px;color:var(--mute)}
+
+/* Revisions, Nov 2026: lighter links, slideshow controls */
+main a,.foot a{text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(17,17,17,.35)}
+main a:hover,.foot a:hover{text-decoration-color:currentColor}
+.sec>h2{font-weight:400}
+.count{display:flex;align-items:center;gap:8px}
+.count button{all:unset;cursor:pointer;padding:0 6px;font-size:16px;line-height:1.45;color:var(--ink)}
+.count button:focus-visible{outline:2px solid var(--a)}
+
+/* Phone menu for the black band */
+.dyskibar .menu{all:unset;display:none;cursor:pointer;color:#fff;font-size:14px;line-height:1.45;padding:10px 0 10px 16px;min-height:24px}
+.dyskibar .menu:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:700px){
+  .dyskibar{flex-wrap:wrap;gap:0}
+  .dyskibar .menu{display:block;margin-left:auto}
+  .dyskibar nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:4px 0 10px}
+  .dyskibar.open nav{display:flex}
+  .dyskibar nav .g{display:flex;flex-direction:column;width:100%}
+  .dyskibar nav .g+.g{border-top:1px solid rgba(255,255,255,.2);margin-top:6px;padding-top:6px}
+  .dyskibar nav .g>*+*::before,.dyskibar nav .g+.g::before{display:none!important}
+  .dyskibar nav a{font-size:16px;padding:8px 0;color:#fff}
+}
+.book{margin-top:24px}
+.box fieldset{border:0;padding:0;margin:0 0 12px}
+.box legend{font-size:14px;color:var(--mute);margin-bottom:4px;padding:0}
+.box label.check{margin:4px 0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tbc{border-left:2px solid var(--b);padding-left:10px}
+
+/* Footer: three tidy columns, short lists, nothing wrapping mid-line */
+.dfoot{font-size:14px;color:var(--mute);padding-top:28px;padding-bottom:40px}
+.dfoot>*{max-width:none}
+.dfoot .fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-bottom:20px}
+.dfoot p{margin:0 0 6px;max-width:42ch}
+.dfoot .fbrand{color:var(--ink);font-weight:600}
+.dfoot .flist{list-style:none;margin:0;padding:0}
+.dfoot .flist li{margin:0 0 6px}
+.dfoot a{color:var(--ink);text-decoration:none}
+.dfoot a:hover{text-decoration:underline}
+.dfoot .cic{max-width:none;margin:0 0 4px}
+@media(max-width:760px){.dfoot .fcols{grid-template-columns:1fr 1fr;gap:20px}.dfoot .fcols>div:first-child{grid-column:1/-1}}
+
+
+</style>
+{% include dyski-assets.html %}
+<link rel="canonical" href="https://dyski.co/Sound-Maps-Residency">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Event",
+ "name": "Sound Maps, Cornwall, with Tom Whitwell",
+ "description": "An album in one week: a five night residency in Port Navas, near Falmouth, with Tom Whitwell of Music Thing Modular, making graphic and text based scores, improvising and recording with modular synths. All meals included, with fully funded places available.",
+ "startDate": "2027-04-17",
+ "endDate": "2027-04-22",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Port Navas",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Port Navas, Falmouth",
+   "addressRegion": "Cornwall",
+   "addressCountry": "GB"
+  }
+ },
+ "image": [
+  "https://dyski.co/images/sound-maps-cornwall-2027-c.jpg"
+ ],
+ "organizer": {
+  "@type": "Organization",
+  "name": "Dyski",
+  "url": "https://dyski.co/"
+ },
+ "performer": {
+  "@type": "Person",
+  "name": "Tom Whitwell"
+ },
+ "offers": {
+  "@type": "AggregateOffer",
+  "lowPrice": "900",
+  "highPrice": "1695",
+  "priceCurrency": "GBP",
+  "availability": "https://schema.org/InStock",
+  "url": "https://dyski.co/Sound-Maps-Residency",
+  "validFrom": "2026-11-29"
+ },
+ "url": "https://dyski.co/Sound-Maps-Residency"
+}
+</script>
+</head>
+<body>
+{% include dyski-head.html sm=true %}
+<header class="wrap top">
+  <a class="brand" href="https://soundmaps.dyski.co/">Sound Maps</a>
+  <nav aria-label="Sound Maps"><span class="parts"><a href="/Sound-Maps-Residency" aria-current="page">Residency</a><a href="https://soundmaps.dyski.co/">Duets</a></span><span class="g more"><a href="https://soundmaps.dyski.co/albums.html">Albums</a><a href="https://soundmaps.dyski.co/archive.html">Graphic scores archive</a></span></nav>
+</header>
+
+<main>
+  <section class="wrap smhead titlerow">
+    <div>
+      <h1>Sound Maps <span class="sep">|</span> Residency</h1>
+      <p class="subline">With Tom Whitwell · Port Navas, Cornwall · <span class="nw">April 17–22, 2027</span></p>
+    </div>
+    <div><p class="sub">An Album in One Week: Graphic Scores in Cornwall's Quiet</p></div>
+    <div class="c3"><div class="twoparts"><div class="part res here"><b>Residency</b><span class="d">A week in Port Navas, Cornwall. <span class="nw">April 17–22, 2027.</span></span></div><a class="part" href="https://soundmaps.dyski.co/"><b>Duets</b><span class="d">Wherever you are, paired with someone far away.</span></a></div></div>
+  </section>
+
+  <section class="wrap cols body">
+    <div>
+      <img class="sq" src="/images/sound-maps-cornwall-2027-c.jpg" width="1600" height="1600" alt="Sound Maps, Cornwall. 5 day residency, Port Navas, April 17 to 22, 2027. An Album in One Week: Graphic Scores in Cornwall's Quiet. Tom Whitwell, with Music Thing Modular." srcset="/images/800/sound-maps-cornwall-2027-c.jpg 800w, /images/sound-maps-cornwall-2027-c.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+      <div class="panel">
+        <h3>The basics</h3>
+        <ul class="plain">
+        <li>Five nights accommodation in Port Navas, Falmouth</li>
+        <li>Four full days of teaching, workshops, discussions and activities</li>
+        <li>All inclusive with breakfast, lunch, dinner, snacks and drinks provided</li>
+        <li>All dietary requirements catered for</li>
+      </ul>
+        <p class="note14">Arrival: Saturday, April 17<br>Departure: Thursday, April 22, morning</p>
+      </div>
+      <div class="panel o">
+        <h3>The highlights</h3>
+        <ul class="plain">
+        <li>A rare chance to spend extended time with Tom, the creator of Music Thing Modular</li>
+        <li>Make new work shaped directly by the sound world of Port Navas, with Tom’s guidance and support throughout the week</li>
+        <li>Explore the shoreline, wooded areas and open spaces, gathering sounds and ideas to weave into your scores</li>
+      </ul>
+      </div>
+      <form class="box inert book" id="book" data-kind="booking" data-places>
+        <input type="hidden" name="formType" value="booking"><input type="hidden" name="eventId" value="SOUND_MAPS_2027"><input type="hidden" name="event" value="Sound Maps 2027, April 17 to 22, 2027"><input type="hidden" name="formStart" value=""><div class="hp" aria-hidden="true"><label>Leave this blank<input name="dyski_hp" tabindex="-1" autocomplete="off"></label></div>
+        <h3>Book now</h3>
+        <label for="bname">Full name *</label><input id="bname" name="name" autocomplete="name" required>
+        <label for="bemail">Email *</label><input id="bemail" name="email" type="email" autocomplete="email" required>
+        <fieldset><legend>Room type *</legend>
+          <label class="check"><input type="radio" name="roomType" value="Master Bed Ground" required> Private king with en suite, £1,695</label>
+          <label class="check"><input type="radio" name="roomType" value="Top Room"> Private king, £1,590</label>
+          <label class="check"><input type="radio" name="roomType" value="Shared room"> Shared room, £1,260</label>
+          <label class="check"><input type="radio" name="roomType" value="Non residential"> Non residential, £900</label>
+        </fieldset>
+        <fieldset><legend>Payment option *</legend>
+          <label class="check"><input type="radio" name="paymentPlan" value="Pay in full" required> Pay in full</label>
+          <label class="check"><input type="radio" name="paymentPlan" value="Three instalments"> Three instalments</label>
+        </fieldset>
+        <label for="bmsg">Message (optional)</label><textarea id="bmsg" name="message" rows="3"></textarea>
+        <button class="primary" type="submit">Book</button>
+        <p class="note14 done" hidden>Thank you.</p>
+      </form>
+      <h3>Booking options</h3>
+      <p class="small">This residency costs from £1,260.</p>
+      <p class="small">The fee brings together an expert-led, curated residency programme alongside accommodation and full catering for the week.</p>
+      <ul class="prices small">
+        <li><span>Shared room</span><span>£1,260</span></li>
+        <li><span>Private king</span><span>£1,590</span></li>
+        <li><span>Private king with en suite</span><span>£1,695</span></li>
+        <li><span><i>Non residential</i></span><span><i>£900</i></span></li>
+      </ul>
+      <p class="small">The non residential option includes full participation in all workshops and shared sessions, plus all daytime meals and refreshments.</p>
+    </div>
+
+    <div>
+      <p>Join Tom Whitwell for a week of exploring graphic and text based scores, improvisation, modular synths and other sound making devices. The residency is grounded in place based making, so the work produced will grow from the place’s own conditions and sound world, with scores and recordings shaped directly by Port Navas.</p>
+      <p>Graphic scores sit at the heart of this residency. We will work with computer generated indeterminate scores alongside other approaches to experimental notation, all shaped by conditions in Port Navas. Each participant will customise these shared structures and develop a personal score that carries the imprint of its location. The aim is simple: to let the local environment lead the work so that local conditions and atmosphere become integral to the compositions.</p>
+      <p>Throughout the week we will look to artists such as John Cage, Bob Cobbing, David Tudor and Pauline Oliveros. Activities will include field recording sessions around Port Navas, collecting sonic textures that feed directly into our score work. You are welcome to bring compact sound making devices that fit inside a shoebox. Tom will also bring modular systems for shared experimentation.</p>
+      <p>By the end of the residency, participants will have created a personal graphic score shaped by place, developed new approaches to sound processing through Eurorack modular synthesis, and contributed to a collaboratively crafted album made in Port Navas. Sound Maps welcomes both experienced modular users and those new to the medium. It offers time to explore graphic notation, to create work rooted in environment and to learn through shared making.</p>
+      <div class="show tall">
+        <div class="track">
+          <img src="/images/1b8735dd-hannah-sound-maps-2025-21.jpg" alt="Pointing at a graphic score drawn on a map" srcset="/images/800/1b8735dd-hannah-sound-maps-2025-21.jpg 800w, /images/1b8735dd-hannah-sound-maps-2025-21.jpg 1067w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/c395c57e-hannah-sound-maps-2025-2.jpg" alt="Two people field recording on the shore" srcset="/images/800/c395c57e-hannah-sound-maps-2025-2.jpg 800w, /images/c395c57e-hannah-sound-maps-2025-2.jpg 1200w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/3814fd31-hannah-sound-maps-2025-35.jpg" alt="The group at dinner on the lawn" srcset="/images/800/3814fd31-hannah-sound-maps-2025-35.jpg 800w, /images/3814fd31-hannah-sound-maps-2025-35.jpg 1067w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/916a8f88-751A0956.jpg" alt="" srcset="/images/800/916a8f88-751A0956.jpg 800w, /images/916a8f88-751A0956.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/e5073a68-751A1068.jpg" alt="" srcset="/images/800/e5073a68-751A1068.jpg 800w, /images/e5073a68-751A1068.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/ef73068d-751A1314.jpg" alt="" srcset="/images/800/ef73068d-751A1314.jpg 800w, /images/ef73068d-751A1314.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/d5e50f08-751A1978.jpg" alt="" srcset="/images/800/d5e50f08-751A1978.jpg 800w, /images/d5e50f08-751A1978.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/9d843fd2-751A2695.jpg" alt="" srcset="/images/800/9d843fd2-751A2695.jpg 800w, /images/9d843fd2-751A2695.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/2391d977-751A1615.jpg" alt="" srcset="/images/800/2391d977-751A1615.jpg 800w, /images/2391d977-751A1615.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/397fbb5b-751A1082.jpg" alt="" srcset="/images/800/397fbb5b-751A1082.jpg 800w, /images/397fbb5b-751A1082.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/e1aafaf1-751A9913.jpg" alt="" srcset="/images/800/e1aafaf1-751A9913.jpg 800w, /images/e1aafaf1-751A9913.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+          <img src="/images/6a4299ad-751A2568.jpg" alt="" srcset="/images/800/6a4299ad-751A2568.jpg 800w, /images/6a4299ad-751A2568.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+        </div>
+      </div>
+      <p class="count"></p>
+    </div>
+
+    <div class="c3">
+      <img class="fig" src="/images/3b6d3e34-751A9728.jpg" alt="Tom Whitwell" srcset="/images/800/3b6d3e34-751A9728.jpg 800w, /images/3b6d3e34-751A9728.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+      <h3>Residency lead</h3>
+      <p>Tom Whitwell is a designer, writer and educator best known for <a href="http://musicthing.co.uk" target="_blank" rel="noopener">Music Thing Modular</a>, the open-source DIY instrument series that includes the influential Turing Machine sequencer, now a modern Eurorack classic. His designs have been used by artists such as James Blake, Thom Yorke, Jonny Greenwood, Chris Carter and Ryuichi Sakamoto, and are built by a global community of musicians and makers.</p>
+      <p>Tom’s most recent and largest scale project is the <a href="https://www.musicthing.co.uk/workshopsystem/" target="_blank" rel="noopener">Workshop System</a>, a compact modular and coding platform designed for the Dyski Sound Maps Residency in April 2024 and used in residencies and education programmes across the UK. A former journalist at The Times, The Face and Mixmag, he is also the author of the widely shared annual series <a href="https://medium.com/@tomwhitwell/52-things-i-learned-in-2025-edeca7e3fdd8" target="_blank" rel="noopener"><i>52 Things I Learned</i></a>, featured by Freakonomics and NPR.</p>
+      <p class="links small"><a href="http://musicthing.co.uk" target="_blank" rel="noopener">musicthing.co.uk<span class="ext" aria-hidden="true"></span></a><br><a href="https://www.instagram.com/tomwhitwell/" target="_blank" rel="noopener">tomwhitwell<span class="ext" aria-hidden="true"></span></a></p>
+          <h3>Residency support</h3>
+      <p>Dyski founder Dion Star is a writer and musician working across experimental sound and collaborative practice, and supports the delivery of the residency throughout the week.</p>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <h2>What people said</h2>
+    <div class="cols three">
+      <img src="/images/260b8c96-SM_testimonials_1.jpg" alt="Sound Maps testimonial" srcset="/images/800/260b8c96-SM_testimonials_1.jpg 800w, /images/260b8c96-SM_testimonials_1.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+      <img src="/images/542298fc-SM_testimonials_2.jpg" alt="Sound Maps testimonial" srcset="/images/800/542298fc-SM_testimonials_2.jpg 800w, /images/542298fc-SM_testimonials_2.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+      <img class="c3" src="/images/361a6616-SM_testimonials_3.jpg" alt="Sound Maps testimonial" srcset="/images/800/361a6616-SM_testimonials_3.jpg 800w, /images/361a6616-SM_testimonials_3.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px">
+    </div>
+  </section>
+
+  <section class="wrap sec" id="booking">
+    <h2>Booking and grants</h2>
+    <div class="cols">
+      <div>
+        <h3>Booking</h3>
+        <p>Submit your booking request and we'll hold your place for three days while we send you a secure payment link. Your place is confirmed on receipt of payment. You can pay in full or spread the cost across three equal instalments.</p>
+        <p class="small"><a href="#book">Go to the booking form</a></p>
+        <h3>Workshop Systems</h3>
+        <p>The Music Thing Modular Workshop System is a compact and open-ended modular instrument that is easy to learn and rewarding to explore. It is patchable, adaptable and works with whatever you already use, from a phone or laptop to pedals or a drum machine.</p>
+        <p>These systems are available for everyone to use throughout the residency.</p>
+        <img class="fig" style="width:100%;display:block" src="/images/c1c71ecb-900-workshopsystem-full-straight-headphones-colour-2.jpg" alt="Music Thing Modular Workshop System">
+      </div>
+      <div>
+        <h3>Dyski grants</h3>
+        <p>We offer grants to support those who may need financial assistance to attend.</p>
+        <p>To apply for a free place, please make sure you are following Dyski on <a href="https://www.instagram.com/dyski.co/" target="_blank" rel="noopener">Instagram</a> or <a href="/Subscribe" target="_blank" rel="noopener">subscribed to the mailing list</a>. Then submit a short statement, no more than 300 words, explaining why you would like to attend. It helps to include how taking part would benefit you personally and what you hope to gain from the experience.</p>
+        <p>These grants fully cover your residency, including accommodation and meals, but travel expenses are not included.</p>
+        <p class="small"><a href="/funded-places">About funded places</a></p>
+        <p>Grant deadline: <b>January 24, 2027</b></p>
+      </div>
+      <div class="c3">
+        <form class="box inert" data-kind="grants">
+          <input type="hidden" name="formType" value="grant"><input type="hidden" name="eventId" value="SOUND_MAPS_2027"><input type="hidden" name="event" value="Sound Maps 2027, April 17 to 22, 2027"><input type="hidden" name="formStart" value=""><div class="hp" aria-hidden="true"><label>Leave this blank<input name="dyski_hp" tabindex="-1" autocomplete="off"></label></div>
+          <h3>Apply for a funded place</h3>
+          <p class="small muted">Sound Maps, Cornwall with Tom Whitwell</p>
+          <label for="gname">Name</label><input id="gname" name="name" autocomplete="name" required>
+          <label for="gemail">Email</label><input id="gemail" name="email" type="email" autocomplete="email" required>
+          <label for="gst">Statement (max 300 words)</label><textarea id="gst" name="statement" rows="6" required></textarea>
+          <button class="primary" type="submit">Submit application</button>
+          <p class="note14 done" hidden>Thank you.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="previous">
+    <h2>Previous editions</h2>
+    <div class="cols">
+      <div>
+        <div class="show wide"><div class="track"><img src="/images/058660df-PXL_20260306_151235153.jpg" alt="" loading="lazy" srcset="/images/800/058660df-PXL_20260306_151235153.jpg 800w, /images/058660df-PXL_20260306_151235153.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/63fd6da7-IMG_1460.jpg" alt="" loading="lazy" srcset="/images/800/63fd6da7-IMG_1460.jpg 800w, /images/63fd6da7-IMG_1460.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/11683012-IMG_8667.jpg" alt="" loading="lazy" srcset="/images/800/11683012-IMG_8667.jpg 800w, /images/11683012-IMG_8667.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/2356c74a-IMG_8656.jpg" alt="" loading="lazy" srcset="/images/800/2356c74a-IMG_8656.jpg 800w, /images/2356c74a-IMG_8656.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/97735a30-IMG_1491.jpg" alt="" loading="lazy" srcset="/images/800/97735a30-IMG_1491.jpg 800w, /images/97735a30-IMG_1491.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/3b8ad907-IMG_8671.jpg" alt="" loading="lazy" srcset="/images/800/3b8ad907-IMG_8671.jpg 800w, /images/3b8ad907-IMG_8671.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"></div></div>
+<p class="count"></p>
+        <h3>Sound Maps 3, Toronto</h3>
+        <p class="dates">March 2–6, 2026</p>
+        <p>These compositions were created during the Dyski Sound Maps residency at Gibraltar Point Centre for the Arts, Toronto Island, March 2–6, 2026.</p>
+        <p class="small">This residency has been made possible with funding support from the Responsive Ecologies Lab at Toronto Metropolitan University, Designing Sound Futures at York University and Building Access in Music Making at Western University.</p>
+        <p class="links small"><a href="https://dyski.bandcamp.com/album/sound-maps-toronto" target="_blank" rel="noopener"><i>Sound Maps, Toronto</i> on Bandcamp<span class="ext" aria-hidden="true"></span></a></p>
+      </div>
+      <div>
+        <div class="show wide"><div class="track"><img src="/images/82b0a209-hannah-sound-maps-2025-23.jpg" alt="A table covered in synths, cables, a mixer and scores" loading="lazy" srcset="/images/800/82b0a209-hannah-sound-maps-2025-23.jpg 800w, /images/82b0a209-hannah-sound-maps-2025-23.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/6a212af1-hannah-sound-maps-2025-34.jpg" alt="Dinner at a long table on the lawn at sunset" loading="lazy" srcset="/images/800/6a212af1-hannah-sound-maps-2025-34.jpg 800w, /images/6a212af1-hannah-sound-maps-2025-34.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/d6a9945f-Sound-Maps-2025-127.jpg" alt="" loading="lazy"><img src="/images/a803de1a-Sound-Maps-2025-12-1.jpg" alt="" loading="lazy" srcset="/images/800/a803de1a-Sound-Maps-2025-12-1.jpg 800w, /images/a803de1a-Sound-Maps-2025-12-1.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/2e9cfcc3-Sound-Maps-2025-34.jpg" alt="" loading="lazy"><img src="/images/da52bdbd-Sound-Maps-2025-15-1.jpg" alt="" loading="lazy" srcset="/images/800/da52bdbd-Sound-Maps-2025-15-1.jpg 800w, /images/da52bdbd-Sound-Maps-2025-15-1.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/cec7a4e0-Sound-Maps-2025-92.jpg" alt="" loading="lazy" srcset="/images/800/cec7a4e0-Sound-Maps-2025-92.jpg 800w, /images/cec7a4e0-Sound-Maps-2025-92.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/5611f277-Sound-Maps-2025-120-2.jpg" alt="" loading="lazy" srcset="/images/800/5611f277-Sound-Maps-2025-120-2.jpg 800w, /images/5611f277-Sound-Maps-2025-120-2.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"></div></div>
+<p class="count"></p>
+        <h3>Sound Maps 2</h3>
+        <p class="dates">April 26 to May 1, 2025</p>
+        <p>At the 2nd edition in 2025, 13 wonderful tracks came together for <a href="https://dyski.bandcamp.com/album/port-navas-sessions-sound-maps-two" target="_blank" rel="noopener"><i>Port Navas Sessions: Sound Maps Two</i></a>.</p>
+      </div>
+      <div class="c3">
+        <div class="show wide"><div class="track"><img src="/images/99e159d1-751A9351.jpg" alt="" loading="lazy" srcset="/images/800/99e159d1-751A9351.jpg 800w, /images/99e159d1-751A9351.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/6bed3caf-751A9369.jpg" alt="" loading="lazy" srcset="/images/800/6bed3caf-751A9369.jpg 800w, /images/6bed3caf-751A9369.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/63158944-751A2101.jpg" alt="" loading="lazy" srcset="/images/800/63158944-751A2101.jpg 800w, /images/63158944-751A2101.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/5f106f2f-751A9920.jpg" alt="" loading="lazy" srcset="/images/800/5f106f2f-751A9920.jpg 800w, /images/5f106f2f-751A9920.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"><img src="/images/ea1db6bd-751A1466.jpg" alt="" loading="lazy" srcset="/images/800/ea1db6bd-751A1466.jpg 800w, /images/ea1db6bd-751A1466.jpg 1600w" sizes="(max-width: 760px) 100vw, 420px"></div></div>
+<p class="count"></p>
+        <h3>Sound Maps 1</h3>
+        <p class="dates">April 13–18, 2024</p>
+        <p>At the first edition of Sound Maps in 2024, participants <a href="/Port-Navas-Sessions">created not <i>one</i> but <i>three</i> albums</a>.</p>
+        <p class="links small"><a href="https://dyski.bandcamp.com/album/port-navas-sessions-sine-wave-portraits" target="_blank" rel="noopener"><i>Sine Wave Portraits</i><span class="ext" aria-hidden="true"></span></a><br><a href="https://dyski.bandcamp.com/album/port-navas-sessions-sound-maps" target="_blank" rel="noopener"><i>Sound Maps</i><span class="ext" aria-hidden="true"></span></a><br><a href="https://dyski.bandcamp.com/album/port-navas-sessions-dyski-orchestra" target="_blank" rel="noopener"><i>Dyski Orchestra</i><span class="ext" aria-hidden="true"></span></a></p>
+      </div>
+    </div>
+    <p class="note14">Port Navas photos by <a href="https://hannahdeoliveirawhitlock.com/DYSKI-SOUND-MAPS-2024-2025" target="_blank" rel="noopener">Hannah de Oliveira Whitlock</a>.</p>
+    <p><a href="https://www.instagram.com/p/DNn4bXGoJef/" target="_blank" rel="noopener">What are people saying about Dyski &amp; Sound Maps?</a></p>
+  </section>
+</main>
+
+{% include dyski-foot.html %}
+
+</body>
+</html>
